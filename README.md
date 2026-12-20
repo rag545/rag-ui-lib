@@ -56,12 +56,12 @@ ToggleVar:Set(true) -- can be true or false
 #### Creating Dropdowns
 Dropdowns allow users to select from a list of predefined options:
 ```lua
-local SmallTable = {"Mana64", "Lmao", "HVH"}
+local SmallTable = {"rag", "Lmao", "HVH"}
 local SelectConfigVar = Config:Dropdown("Select Config", SmallTable, function(t)
     ValueDropdown = t
     print(ValueDropdown)
 end)
-SelectConfigVar:Set("Mana64") -- any existing name in the table, e.g., "Mana64"
+SelectConfigVar:Set("rag") -- any existing name in the table, e.g., "rag"
 SelectConfigVar:Refresh({"New Mana64", "Legit"}) -- Refresh the dropdown with new table values
 ```
 
